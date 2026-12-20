@@ -1,2 +1,1 @@
-# street-boss-extreme-driving
-Car simulator 
+# STREET BOSS™: EXTREME DRIVING
